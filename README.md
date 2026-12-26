@@ -919,6 +919,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [afterimage](https://github.com/s2-streamstore/afterimage) - Multiplayer pixel canvas with replayable history.
 - [dropet](https://github.com/raythurman2386/dropet) - Desktop pet that also lives in the terminal and the browser. ([Play](https://raythurman2386.github.io/dropet/))
 - [fingerbeat](https://github.com/threebdev/fingerbeat) - Shows your pulse through a phone camera, not for medical use. ([Play](https://fingerbeat.threeb.dev))
+- [bloodopolis](https://github.com/SuarezPM/bloodopolis) - City builder ported from Micropolis that also runs a country of 1,000 cities. ([Play](https://bloodopolis.vercel.app))
 
 ### Game ports and tools
 
